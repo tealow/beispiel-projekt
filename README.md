@@ -37,6 +37,15 @@ Beiträge sind willkommen! Bitte erstelle einen Fork des Repositories und öffne
 
 Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
 
+## Changelog
+
+### v1.1.0 — 2026-05-05
+- Dokumentation erweitert
+- Changelog hinzugefügt
+
+### v1.0.0
+- Initiales Release
+
 ---
 
 Erstellt mit Claude Code
